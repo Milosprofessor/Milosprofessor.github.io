@@ -8,7 +8,8 @@ const browser = await chromium.launch({headless:true,channel:"chrome",args:["--n
 const expected = [
   "https://milosprofessor.github.io/matematikon-5/",
   "https://matematikon6-8.milos-python.workers.dev/",
-  "https://milosprofessor.github.io/python-od-nule/"
+  "https://milosprofessor.github.io/python-od-nule/",
+  "https://milosprofessor.github.io/matematicki-milioner/"
 ];
 const targets=[
   {label:"desktop",width:1440,height:900},
@@ -33,11 +34,11 @@ try{
       await page.goto(base,{waitUntil:"networkidle",timeout:30000});
       await page.locator("#hero-title").waitFor();
       assert.match(await page.locator("#hero-title").innerText(),/Znanje koje/i);
-      assert.equal(await page.locator(".platform-card").count(),3);
+      assert.equal(await page.locator(".platform-card").count(),4);
       assert.deepEqual(await page.locator(".platform-card").evaluateAll(xs=>xs.map(x=>x.href)),expected);
       assert.equal(await page.locator(".brand").count(),1);
       assert.equal(await page.locator(".hero-art").count(),1);
-      assert.equal(await page.locator(".platform-card .card-bottom").count(),3);
+      assert.equal(await page.locator(".platform-card .card-bottom").count(),4);
       assert.equal(await page.locator(".nav-cta").count(),1);
       const vars=await page.evaluate(()=>({
         style:document.styleSheets.length,
