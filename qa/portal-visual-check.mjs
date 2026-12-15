@@ -6,6 +6,7 @@ const {chromium} = require("@playwright/test");
 const base = process.env.QA_URL || "http://127.0.0.1:4173/";
 const browser = await chromium.launch({headless:true,channel:"chrome",args:["--no-sandbox"]});
 const expected = [
+  "https://milosprofessor.github.io/matematikos/",
   "https://milosprofessor.github.io/matematikon-5/",
   "https://matematikon6-8.milos-python.workers.dev/",
   "https://milosprofessor.github.io/python-od-nule/",
@@ -34,11 +35,11 @@ try{
       await page.goto(base,{waitUntil:"networkidle",timeout:30000});
       await page.locator("#hero-title").waitFor();
       assert.match(await page.locator("#hero-title").innerText(),/Znanje koje/i);
-      assert.equal(await page.locator(".platform-card").count(),4);
+      assert.equal(await page.locator(".platform-card").count(),5);
       assert.deepEqual(await page.locator(".platform-card").evaluateAll(xs=>xs.map(x=>x.href)),expected);
       assert.equal(await page.locator(".brand").count(),1);
       assert.equal(await page.locator(".hero-art").count(),1);
-      assert.equal(await page.locator(".platform-card .card-bottom").count(),4);
+      assert.equal(await page.locator(".platform-card .card-bottom").count(),5);
       assert.equal(await page.locator(".nav-cta").count(),1);
       const vars=await page.evaluate(()=>({
         style:document.styleSheets.length,

@@ -123,6 +123,20 @@ h1,h2,h3,p{overflow-wrap:break-word}
 .visual-68{background:linear-gradient(145deg,#182e49,#464b86)}
 .visual-py{background:linear-gradient(145deg,#273e37,#3b7255)}
 .visual-milioner{background:linear-gradient(145deg,#0d1b3e 0%,#1b356e 56%,#5a441e 100%)}
+.visual-os{background:linear-gradient(135deg,#0f2544 0%,#0d6e7a 58%,#14b8a6 100%)}
+.visual-os .visual-shape--ring{border-color:rgba(215,255,100,.34)}
+.visual-os .visual-shape--square{border-color:rgba(153,246,228,.4)}
+.visual-os .visual-triangle{stroke:rgba(255,255,255,.42)}
+.visual-os-badge{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:134px;height:134px;border-radius:30px;border:2px solid rgba(215,255,100,.72);background:radial-gradient(circle at 35% 25%,rgba(20,184,166,.32),rgba(11,31,56,.92));box-shadow:0 20px 40px rgba(0,0,0,.3),0 0 28px rgba(20,184,166,.28);transition:transform .4s,box-shadow .4s}
+.visual-os-dot{position:absolute;top:14px;right:14px;width:11px;height:11px;border-radius:50%;background:#d7ff64;box-shadow:0 0 12px rgba(215,255,100,.8)}
+.visual-os-symbol{font-size:3.5rem;font-weight:850;line-height:1;color:#fff;letter-spacing:-.04em}
+.visual-os-sub{margin-top:6px;font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#d7ff64}
+.platform-card--featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.18fr);border-color:#9bd6d1;box-shadow:0 14px 36px rgba(13,110,122,.1)}
+.platform-card--featured .card-visual{height:100%;min-height:240px}
+.platform-card--featured:hover .visual-os-badge{transform:scale(1.06) translateY(-3px);box-shadow:0 24px 44px rgba(0,0,0,.34),0 0 34px rgba(215,255,100,.38)}
+.card-cyrl-sub{font-weight:650;color:#0d6e7a;font-size:1.15rem}
+.card-status--featured{color:#0d6e7a;font-weight:750}
+.card-status--featured::before{background:#14b8a6;box-shadow:0 0 0 4px rgba(20,184,166,.2)}
 .visual-shape--diamond{width:88px;height:88px;left:24px;bottom:-26px;transform:rotate(45deg);border-color:rgba(252,211,77,.42)}
 .visual-milioner .visual-shape--ring{border-color:rgba(125,211,252,.32)}
 .visual-milioner-badge{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:128px;height:128px;border-radius:50%;border:2px solid rgba(252,211,77,.72);background:radial-gradient(circle at 42% 32%,rgba(30,58,138,.88),rgba(6,15,40,.94));box-shadow:0 16px 34px rgba(0,0,0,.28),0 0 26px rgba(245,158,11,.22);transition:transform .4s,box-shadow .4s}
@@ -215,6 +229,8 @@ h1,h2,h3,p{overflow-wrap:break-word}
   .overview-item:not(:first-child){padding-left:22px}
   .platforms{padding:90px 0}
   .card-visual{height:172px}
+  .platform-card--featured{display:flex;flex-direction:column}
+  .platform-card--featured .card-visual{height:196px;min-height:0}
   .visual-number{font-size:6rem}
   .visual-68 .visual-number{font-size:3.4rem}
   .visual-code{font-size:.77rem;padding:12px}
