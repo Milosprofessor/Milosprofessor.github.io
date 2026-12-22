@@ -123,6 +123,16 @@ h1,h2,h3,p{overflow-wrap:break-word}
 .visual-68{background:linear-gradient(145deg,#182e49,#464b86)}
 .visual-py{background:linear-gradient(145deg,#273e37,#3b7255)}
 .visual-milioner{background:linear-gradient(145deg,#0d1b3e 0%,#1b356e 56%,#5a441e 100%)}
+.visual-potera{background:linear-gradient(145deg,#081526 0%,#132d4c 54%,#6b1b2b 100%)}
+.visual-potera .visual-shape--ring{border-color:rgba(34,211,238,.34)}
+.visual-potera .visual-shape--square{border-color:rgba(248,113,113,.42)}
+.visual-potera-badge{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:132px;height:132px;border-radius:26px;border:2px solid rgba(34,211,238,.68);background:radial-gradient(circle at 38% 28%,rgba(19,45,76,.92),rgba(7,17,28,.96));box-shadow:0 16px 34px rgba(0,0,0,.32),0 0 26px rgba(239,68,68,.24);transition:transform .4s,box-shadow .4s}
+.visual-potera-stairs{display:flex;flex-direction:column;align-items:center;gap:6px;width:74px}
+.visual-potera-stairs span{display:block;height:10px;border-radius:4px}
+.visual-potera-stairs .stair-red{width:100%;background:#ef4444;box-shadow:0 0 12px rgba(239,68,68,.45)}
+.visual-potera-stairs .stair-cyan{width:76%;background:#22d3ee;box-shadow:0 0 12px rgba(34,211,238,.45)}
+.visual-potera-stairs .stair-gold{width:54%;background:#f59e0b;box-shadow:0 0 12px rgba(245,158,11,.45)}
+.visual-potera-sub{margin-top:11px;font-size:.63rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#e2f6ff}
 .visual-os{background:linear-gradient(135deg,#0f2544 0%,#0d6e7a 58%,#14b8a6 100%)}
 .visual-os .visual-shape--ring{border-color:rgba(215,255,100,.34)}
 .visual-os .visual-shape--square{border-color:rgba(153,246,228,.4)}
@@ -158,6 +168,7 @@ h1,h2,h3,p{overflow-wrap:break-word}
 .platform-card:hover .visual-shape--square{transform:rotate(38deg) translate(6px,-6px)}
 .platform-card:hover .visual-code{transform:rotate(0) translateY(-5px)}
 .platform-card:hover .visual-milioner-badge{transform:scale(1.06) translateY(-3px);box-shadow:0 20px 38px rgba(0,0,0,.32),0 0 34px rgba(251,191,36,.36)}
+.platform-card:hover .visual-potera-badge{transform:scale(1.06) translateY(-3px);box-shadow:0 20px 38px rgba(0,0,0,.36),0 0 34px rgba(34,211,238,.36)}
 .platform-card:hover .visual-shape--diamond{transform:rotate(60deg) translate(6px,-6px)}
 .card-content{padding:28px 26px 24px;display:flex;flex:1;flex-direction:column;gap:0}
 .card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#49888c;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.115em}
@@ -198,6 +209,7 @@ h1,h2,h3,p{overflow-wrap:break-word}
 .reveal-delay-2{transition-delay:.18s}
 .reveal-delay-3{transition-delay:.27s}
 .reveal-delay-4{transition-delay:.36s}
+.reveal-delay-5{transition-delay:.45s}
 @keyframes orbit-spin{to{transform:rotate(360deg)}}
 @keyframes orbit-spin-reverse{to{transform:rotate(-360deg)}}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
