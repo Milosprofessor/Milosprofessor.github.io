@@ -169,6 +169,21 @@ h1,h2,h3,p{overflow-wrap:break-word}
 .platform-card:hover .visual-code{transform:rotate(0) translateY(-5px)}
 .platform-card:hover .visual-milioner-badge{transform:scale(1.06) translateY(-3px);box-shadow:0 20px 38px rgba(0,0,0,.32),0 0 34px rgba(251,191,36,.36)}
 .platform-card:hover .visual-potera-badge{transform:scale(1.06) translateY(-3px);box-shadow:0 20px 38px rgba(0,0,0,.36),0 0 34px rgba(34,211,238,.36)}
+.visual-malamatura{background:linear-gradient(145deg,#163029 0%,#1f473c 58%,#2e5b46 100%)}
+.visual-malamatura .visual-shape--circle{border-color:rgba(251,247,238,.28)}
+.visual-malamatura .visual-triangle{stroke:rgba(251,247,238,.32)}
+.visual-matura-book{position:relative;z-index:1;width:146px;padding:15px 18px 14px 16px;border-radius:10px 6px 6px 10px;background:#fbf7ee;border:2px solid #182026;box-shadow:6px 6px 0 rgba(10,22,18,.45);color:#182026;display:flex;flex-direction:column;gap:5px;transform:rotate(-2.5deg);transition:transform .4s cubic-bezier(.2,.65,.2,1),box-shadow .4s}
+.visual-matura-book::before{content:"";position:absolute;left:7px;top:0;bottom:0;width:1px;background:rgba(200,67,46,.35)}
+.visual-matura-tabs{position:absolute;right:-10px;top:12px;bottom:12px;display:flex;flex-direction:column;justify-content:space-between;gap:3px}
+.visual-matura-tabs span{display:block;width:9px;flex:1;border-radius:0 3px 3px 0;border:1.5px solid #182026;border-left:0}
+.visual-matura-kicker{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#1a7557;padding-left:4px}
+.visual-matura-title{font-family:Georgia,"Times New Roman",serif;font-size:1.24rem;font-weight:800;line-height:1.05;letter-spacing:-.02em;color:#182026;padding-left:4px}
+.visual-matura-levels{display:flex;align-items:flex-end;gap:4px;margin-top:4px;padding-left:4px}
+.visual-matura-levels i{display:block;width:16px;border-radius:2px;border:1.5px solid #182026}
+.visual-matura-levels i:nth-child(1){height:7px;background:#1c7c54}
+.visual-matura-levels i:nth-child(2){height:11px;background:#d98218}
+.visual-matura-levels i:nth-child(3){height:15px;background:#c8432e}
+.platform-card:hover .visual-matura-book{transform:rotate(0deg) translateY(-4px) scale(1.04);box-shadow:8px 10px 0 rgba(10,22,18,.5)}
 .platform-card:hover .visual-shape--diamond{transform:rotate(60deg) translate(6px,-6px)}
 .card-content{padding:28px 26px 24px;display:flex;flex:1;flex-direction:column;gap:0}
 .card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#49888c;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.115em}
